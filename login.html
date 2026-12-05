@@ -1,0 +1,39 @@
+{% extends "nav.html" %}
+{% block content%}
+{% load static %}
+<section class="contact_section layout_padding">
+    <div class="container px-0">
+      <div class="heading_container ">
+        <h2 class="">
+          Login
+        </h2>
+      </div>
+    </div>
+                    
+
+    <div class="col-md-6 col-lg-5 px-0">
+      <form method="post">
+        {% csrf_token %}
+        <div>
+            <input type="text" placeholder="User Name" name="uname">
+          </div>
+  
+        <div>
+            <input type="password" placeholder="password" name="psw"/>
+          </div>
+
+        <div>
+            <input type="submit" value="login">
+        </div>
+
+          </div>
+        
+        
+    </form>
+    </div>
+          
+{% for i in messages %}
+<script>alert("{{i}}")</script>
+{% endfor %}
+
+{% endblock %}

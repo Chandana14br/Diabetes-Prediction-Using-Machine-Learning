@@ -1,0 +1,53 @@
+{% extends "nav.html" %}
+{% block content %}
+<section class="contact_section layout_padding">
+    <div class="container px-0">
+      <div class="heading_container ">
+        <h2 class="">
+          Diabetes Prediction
+        </h2>
+      </div>
+    </div>
+
+        <div class="col-md-6 col-lg-5 px-0">
+          <form method="post" action="diabetesprediction">
+            {% csrf_token %}
+            <div>
+                <input type="text" placeholder="Pregnancies" name="pregnan">
+                <input type="text" placeholder="Glucose" name="glu">
+                <input type="text" placeholder="BloodPressure" name="blood">
+                
+                <input type="text" placeholder="SkinThickness" name="skin">
+                <input type="text" placeholder="Insulin" name="insu">
+                <input type="text" placeholder="BMI" name="bmi">
+                <input type="text" placeholder="DiabetesPedigree" name="diabetes">
+                <input type="text" placeholder="Age" name="age">
+                
+
+                <input type="submit" value="predict">
+
+            </div>
+            
+            
+        </form>
+        </div>
+              
+{% for i in messages %}
+<script>alert("{{i}}")</script>
+{% endfor %}
+
+{% endblock %}
+
+
+
+
+
+
+
+      
+            
+                
+
+                
+
+              DiabetesPedigreeFunction

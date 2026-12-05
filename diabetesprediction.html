@@ -1,0 +1,56 @@
+{% extends "nav.html" %}
+{% block content %}
+<section class="contact_section layout_padding">
+    <div class="container px-0">
+      <div class="heading_container ">
+        <h2 class="">
+          Diabetes Prediction Output
+        </h2>
+      </div>
+    </div>
+    
+        <div class="col-md-6 col-lg-5 px-0">
+          <form method="post" action="logout">
+            {% csrf_token %}
+            <div>
+                <input type="text" placeholder="Pregnancies: {{pregnan}}" name="pregnan">
+                <input type="text" placeholder="Glucose: {{glu}}" name="glu">
+                <input type="text" placeholder="BloodPressure: {{blood}}" name="blood">
+                <input type="text" placeholder="Insulin: {{insu}}" name="insu">
+                
+                <input type="text" placeholder="SkinThickness: {{skin}}" name="skin">
+                <input type="text" placeholder="BMI: {{bmi}}" name="bmi">
+                <input type="text" placeholder="DiabetesPedigree: {{diabetes}}" name="diabetes">
+                <input type="text" placeholder="Age: {{age}}" name="age">
+                
+                
+                
+                <input type="text" placeholder="Predicted diabetes: {{prediction}}" name="predict">
+
+                <input type="submit" value="Logout">
+
+            </div>
+            
+            
+        </form>
+        </div>
+              
+{% for i in messages %}
+<script>alert("{{i}}")</script>
+{% endfor %}
+
+{% endblock %}
+
+
+
+
+
+
+
+      
+            
+                
+
+                
+
+              

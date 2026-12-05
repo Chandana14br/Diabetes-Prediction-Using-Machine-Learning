@@ -1,0 +1,58 @@
+{% extends "nav.html" %}
+{% block content%}
+{% load static %}
+<section class="contact_section layout_padding">
+    <div class="container px-0">
+      <div class="heading_container ">
+        <h2 class="">
+          Register
+        </h2>
+      </div>
+    </div>
+                    
+        <div class="row justify-content-center position-relative" style="margin-top: -200px; z-index: 1;">
+            <div class="col-lg-8">
+                <div class="bg-white rounded p-5 m-5 mb-0">
+                    <form  method="post">
+                        {% csrf_token %}
+
+                        
+
+                        </div>
+                        <div class="row g-3">
+                            <div class="col-12 col-sm-6">
+                                <input type="text" class="form-control bg-light border-0" placeholder="First Name" name="fname" style="height: 55px;">
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <input type="text" class="form-control bg-light border-0" placeholder="Last Name" name="lname" style="height: 55px;">
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <input type="text" class="form-control bg-light border-0" placeholder="User Name" name="uname" style="height: 55px;">
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <input type="email" class="form-control bg-light border-0" placeholder="Your Email" name="email" style="height: 55px;">
+                            </div>
+                            <div class="col-12">
+                                <input type="password" class="form-control bg-light border-0" placeholder="Password"  name="psw" style="height: 55px;">
+                            </div>
+                            <div class="col-12">
+                                <input type="password" class="form-control bg-light border-0" placeholder=" Confirm Password" name="psw1" style="height: 55px;">
+                            </div>
+                            <button>
+                                <div class="send_bt">Register</div></button>
+                                <div class="send_bt"><a href="register"></a></div>
+                                </div>
+                            
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% for i in messages %}
+<script>alert("{{i}}")</script>
+{% endfor %}
+
+{% endblock %}
